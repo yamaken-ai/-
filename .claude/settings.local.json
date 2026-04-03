@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile app.py modules/data_loader.py modules/task_detector.py modules/preprocessor.py modules/auto_modeler.py modules/evaluator.py modules/explainer.py modules/predictor.py)",
+      "Bash(py --version)",
+      "Read(//usr/**)",
+      "Read(//usr/local/**)",
+      "Bash(python3 -m py_compile \"/c/Users/yamas/OneDrive/デスクトップ/sony予測アプリ/modules/preprocessor.py\")",
+      "Read(//c/Users/yamas/AppData/Local/Programs/**)",
+      "Bash(ls /c/Python*)",
+      "Read(//c/Users/yamas/**)",
+      "Bash(find /c/Users/yamas -name *.exe)",
+      "Bash(zip --version)",
+      "Bash(powershell.exe -Command 'Get-Command Compress-Archive')",
+      "Bash(powershell.exe -Command [System.IO.Compression.ZipFile]::CreateFromDirectory)",
+      "Bash(OUTPUT=\"C:/Users/yamas/OneDrive/デスクトップ/sony予測アプリ/AutoML予測アプリ_利用手順書.docx\")",
+      "Bash(SRC=\"/tmp/docx_build\")",
+      "Bash(__NEW_LINE_b0885dadc8e51411__ powershell.exe -Command \":*)",
+      "Bash(powershell.exe -Command \":*)",
+      "Bash(mkdir -p /tmp/docx_edit)",
+      "Bash(cp \"C:/Users/yamas/OneDrive/デスクトップ/sony予測アプリ/AutoML予測アプリ_利用手順書.docx\" /tmp/docx_edit/manual.docx)",
+      "Read(//tmp/**)",
+      "Bash(mkdir -p /tmp/docx_edit/unpacked)"
+    ]
+  }
+}
